@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+main{
+    height: 100vh;
+    width: 100%;
+    background-color:aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+#todo{
+    height: 70%;
+    width: 50%;
+    background-color: bisque;
+    border: 1.5px solid maroon;
+    border-radius: 10px;
+
+}
+
+input{
+    width: 90%;
+    height: 8%;
+    margin-top: 15px;
+    border-radius: 5px;
+    border: solid grey 2px;
+    font-size: large;
+    margin-left: 50px;
+    padding-left: 10px;
+    
+
+}
+
+button{
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid orange;
+    font-size: large;
+    background-color: orange;
+    color: whitesmoke;
+    margin-left: 500px;
+    cursor: pointer;
+
+}
+
+p{
+    color: red;
+    font-size: large;
+    margin-left: 300px;
+}
+
+ul{
+    height: 70%;
+    width: 80%;
+    /* background-color: coral; */
+    margin-left: 9%;
+    font-size: large;
+    color: chocolate;
+}
